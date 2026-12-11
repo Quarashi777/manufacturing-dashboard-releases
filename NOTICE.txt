@@ -1,0 +1,12 @@
+著作権と利用の条件
+
+この配布物（アプリのイメージ・スクリプト・文書を含む一式）の著作権は Kim に帰属します。
+この配布物にはライセンスを付けていません。著作権者の書面の許可なく、利用・複製・改変・再配布・
+公開をすることを禁じます。許可を受けた顧客は、許可の範囲でだけ利用できます。
+
+PostgreSQL・Caddy など同梱の第三者のイメージは、それぞれの著作権者のライセンスに従います。
+
+Copyright (c) 2026 Kim. All rights reserved.
+No license is granted. Use, copying, modification, redistribution or publication
+without the written permission of the copyright holder is prohibited.
+Third-party images included (PostgreSQL, Caddy and others) remain under their own licenses.
